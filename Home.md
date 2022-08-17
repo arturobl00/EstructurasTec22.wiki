@@ -98,3 +98,191 @@ var thisVariableNameIsSoLong;
 Modifica las declaraciones y asignaciones existentes para que sus nombres usen camelCase.
 
 No crees ninguna variable nueva.
+
+# Explora las diferencias entre las palabras claves var y let
+Uno de los mayores problemas con la declaración de variables utilizando la palabra clave var es que tú puedes fácilmente sobrescribir declaraciones de variables:
+
+var camper = "James";
+var camper = "David";
+console.log(camper);
+En el código anterior, la variable camper se declara originalmente como James, y se anula para ser David. La consola después muestra la cadena de texto David.
+
+En una aplicación pequeña, tal vez no te encuentres con este tipo de problema. Pero a medida que tu código base se hace más grande, puedes ser que accidentalmente sobrescribas una variable que no tenías la intención de hacer. Debido a que este comportamiento no causa un error, la búsqueda y corrección de errores se vuelve más difícil.
+
+Una palabra clave llamada let fue introducida en ES6, una actualización importante para JavaScript, para resolver este problema potencial con la palabra clave var. Aprenderás sobre otras características de ES6 en desafíos posteriores.
+
+Si reemplazas var por let en el código anterior, resultará en un error:
+
+let camper = "James";
+let camper = "David";
+El error se puede ver en tu consola de tu navegador.
+
+Así que a diferencia de var, al usar let, una variable con el mismo nombre solo puede declararse una vez.
+
+Actualiza el código para que solo utilice la palabra clave let.
+
+# Declara una variable de solo lectura con la palabra clave const
+La palabra clave let no es la única manera nueva de declarar variables. En ES6, tú también puedes declarar variables usando la palabra clave const.
+
+const tiene todas las características increíbles que tiene let, con el bono añadido de que las variables declaradas usando const son de solo lectura. Son un valor constante, lo que significa que una vez que una variable es asignada con const, no se puede reasignar:
+
+const FAV_PET = "Cats";
+FAV_PET = "Dogs";
+La consola mostrará un error debido a la reasignación del valor de FAV_PET.
+
+Siempre debes nombrar variables que no quieras reasignar usando la palabra clave const. Esto ayuda cuando intentas reasignar accidentalmente una variable que está destinada a permanecer constante.
+
+Nota: Es común que los desarrolladores usen identificadores de variables en mayúsculas para valores inmutables y minúsculas o camelCase para valores mutables (objetos y arreglos). Aprenderás más sobre objetos, arreglos y valores inmutables y mutables en desafíos posteriores. También en desafíos posteriores, verás ejemplos de identificadores de variables mayúsculas, minúsculas o camelCase.
+
+Cambia el código para que todas las variables se declaren con let o const. Usa let cuando quieras que la variable cambie y const cuando quieras que la variable permanezca constante. Además, renombra variables declaradas con const para adaptarse a las prácticas comunes. No debes cambiar las palabras asignadas a las variables.
+
+# Suma dos números con JavaScript
+Number (número) es un tipo de datos en JavaScript que representa datos numéricos.
+
+Ahora intentemos sumar dos números usando JavaScript.
+
+JavaScript utiliza el símbolo + como un operador de adición cuando se coloca entre dos números.
+
+Ejemplo:
+
+const myVar = 5 + 10;
+myVar ahora tiene el valor 15.
+
+Cambia el 0 para que la suma sea igual a 20.
+
+# Resta un número de otro con JavaScript
+También podemos restar un número de otro.
+
+JavaScript utiliza el símbolo - para restar.
+
+Ejemplo
+
+const myVar = 12 - 6;
+myVar tendrá el valor 6.
+
+Cambia el 0 para que la diferencia sea 12.
+
+# Multiplica dos números con JavaScript
+También podemos multiplicar un número por otro.
+
+JavaScript utiliza el símbolo * para multiplicar dos números.
+
+Ejemplo
+
+const myVar = 13 * 13;
+myVar ahora tendrá el valor 169.
+
+Cambia el 0 para que el producto sea igual a 80.
+
+# Divide un número entre otro con JavaScript
+También podemos dividir un número entre otro.
+
+JavaScript utiliza el símbolo / para la división.
+
+Ejemplo
+
+const myVar = 16 / 2;
+myVar ahora tiene el valor 8.
+
+Cambia el 0 para que el quotient (cociente) sea igual a 2.
+
+# Incrementa un número con JavaScript
+Puedes fácilmente incrementar o sumar uno a una variable con el operador ++.
+
+i++;
+es equivalente a
+
+i = i + 1;
+Nota: Toda la línea se convierte en i++;, eliminando la necesidad del signo de igualdad.
+
+Cambia el código para usar el operador ++ en myVar.
+
+# Decrementa un número con JavaScript
+Puedes fácilmente decrementar o disminuir una variable por uno utilizando el operador --.
+
+i--;
+es el equivalente de
+
+i = i - 1;
+Nota: La linea se convierte en i--;, eliminando la necesidad del signo igual.
+
+Cambia el código para usar el operador -- en myVar.
+
+# Crea números decimales con JavaScript
+También podemos almacenar números decimales en variables. Los números decimales a veces se denominan números de coma flotante o flotantes.
+
+Nota: computadoras representan números con precisión finita. Por eso las operaciones de punto flotante no pueden representar exactamente verdaderas operaciones aritméticas, y esto conduce a muchas situaciones sorprendentes. si te enfrentas con uno de estos problemas, abre el tema en el [foro de freeCodeCamp](https://forum.freecodecamp.org/).
+
+Crea una variable myDecimal y dale un valor decimal con una parte fraccional (por ejemplo, 5.7).
+
+# Multiplica dos números decimales con JavaScript
+En JavaScript, también puedes realizar cálculos con números decimales, al igual que con números enteros.
+
+Multipliquemos dos números decimales para obtener su producto.
+
+Cambia el 0.0 para que el producto sea igual a 5.0.
+
+# Divide un decimal entre otro con JavaScript
+Ahora dividamos un decimal entre otro.
+
+Cambia el 0.0 para que el cociente (quotient) sea igual a 2.2.
+
+# Encuentra un resto en JavaScript
+El operador de resto % entrega el resto de la división entre dos números.
+
+Ejemplo
+
+5 % 2 = 1 porque
+Math.floor(5 / 2) = 2 (Cociente)
+2 * 2 = 4
+5 - 4 = 1 (Resto)
+Uso
+En matemáticas, un número se puede comprobar para saber si es par o impar revisando el resto de la división del número por 2.
+
+17 % 2 = 1 (17 es impar)
+48 % 2 = 0 (48 es par)
+Nota: El operador de resto es a veces incorrectamente referido como el operador módulo. Es muy similar al módulo, pero no funciona adecuadamente con números negativos.
+
+Establece remainder igual al resto de 11 dividido entre 3 usando el operador de resto (%).
+
+# Asignación compuesta con adición aumentada
+En la programación, es común utilizar asignaciones para modificar el contenido de una variable. Recuerda que todo lo que está a la derecha del signo de igualdad se evalúa primero, así que podemos decir:
+
+myVar = myVar + 5;
+para sumar 5 a myVar. Dado que se trata de un patrón tan común, hay operadores que hacen tanto la operación matemática como la asignación en un solo paso.
+
+Uno de estos operadores es el operador +=.
+
+let myVar = 1;
+myVar += 5;
+console.log(myVar);
+Se mostrará un 6 en la consola.
+
+Convierte las asignaciones de a, b y c para que utilicen el operador +=.
+
+# Asignación compuesta con resta aumentada
+Al igual que el operador +=, -= resta un número de una variable.
+
+myVar = myVar - 5;
+le restara 5 de myVar. Esto se puede reescribir como:
+
+myVar -= 5;
+Convierte las tareas de a, b, y c para utilizar el operador -=.
+
+# Asignación compuesta con multiplicación aumentada
+El operador *= multiplica una variable por un número.
+
+myVar = myVar * 5;
+se multiplicará myVar por 5. Esto se puede reescribir como:
+
+myVar *= 5;
+Convierte las tareas de a, b, y c para utilizar el operador *=.
+
+# Asignación compuesta con división aumentada
+El operador /= divide una variable entre otro número.
+
+myVar = myVar / 5;
+Dividirá myVar por 5. Esto se puede reescribir como:
+
+myVar /= 5;
+Convierte las tareas de a, b, y c para utilizar el operador /=.
